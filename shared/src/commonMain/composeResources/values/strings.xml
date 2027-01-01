@@ -1,6 +1,6 @@
 <resources>
     <!-- App -->
-    <string name="app_name">ATTO Media</string>
+    <string name="app_name">ATTO 2 Media</string>
 
     <!-- Modules -->
     <string name="module_folders">Folders</string>
@@ -54,7 +54,7 @@
     <string name="nav_voice">Voice AI</string>
     <string name="nav_exit">Exit</string>
     <string name="nav_cancel">Cancel</string>
-    <string name="exit_confirm">Exit ATTO Media?</string>
+    <string name="exit_confirm">Exit ATTO 2 Media?</string>
 
     <!-- Folders screen -->
     <string name="folders_title">Folders</string>

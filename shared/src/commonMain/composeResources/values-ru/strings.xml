@@ -1,6 +1,6 @@
 <resources>
     <!-- App -->
-    <string name="app_name">ATTO Media</string>
+    <string name="app_name">ATTO 2 Media</string>
 
     <!-- Modules -->
     <string name="module_folders">Папки</string>
@@ -54,7 +54,7 @@
     <string name="nav_voice">Голосовой ИИ</string>
     <string name="nav_exit">Выйти</string>
     <string name="nav_cancel">Отмена</string>
-    <string name="exit_confirm">Выйти из ATTO Media?</string>
+    <string name="exit_confirm">Выйти из ATTO 2 Media?</string>
 
     <!-- Folders screen -->
     <string name="folders_title">Папки</string>

@@ -26,13 +26,13 @@ android {
 	flavorDimensions += "mode"
 	productFlavors {
 		create("auto") {
-			resValue("string", "app_name", "ATTO Mirror")
+			resValue("string", "app_name", "ATTO 2 Mirror")
 			resValue("color", "ic_launcher_background", "#00897B")
 			proguardFile(sharedDir.resolve("src/auto/rules.pro"))
 		}
 		create("fs") {
 			applicationIdSuffix = ".fs"
-			resValue("string", "app_name", "ATTO Mirror FS")
+			resValue("string", "app_name", "ATTO 2 Mirror FS")
 			resValue("color", "ic_launcher_background", "#8E24AA")
 		}
 	}

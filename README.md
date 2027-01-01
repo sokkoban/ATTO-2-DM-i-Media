@@ -1,19 +1,21 @@
-<p align="center"><img src="shared/src/commonMain/composeResources/drawable/ic_launcher.png" width="120" alt="ATTO Media"></p>
+<p align="center"><img src="shared/src/commonMain/composeResources/drawable/ic_launcher.png" width="120" alt="ATTO 2 DM-i Media"></p>
 
-# ATTO Media
+# ATTO 2 DM-i Media
 
 **ТВ, видео и музика за пътниците, на дисплея на BYD ATTO 2 DM-i.**
 
-ATTO Media се разработва от [sokkoban](https://github.com/sokkoban). Това е независим проект, който не е свързан с BYD или Google.
+На телефона приложението се казва **ATTO 2 Media**.
 
-*ATTO Media brings TV, video and music to the built-in display of the BYD ATTO 2 DM-i through Android Auto. Developed by sokkoban, based on [Fermata](https://github.com/AndreyPavlenko/Fermata) by Andrey Pavlenko.*
+ATTO 2 DM-i Media се разработва от [sokkoban](https://github.com/sokkoban). Това е независим проект, който не е свързан с BYD или Google.
+
+*ATTO 2 DM-i Media brings TV, video and music to the built-in display of the BYD ATTO 2 DM-i through Android Auto. Developed by sokkoban, based on [Fermata](https://github.com/AndreyPavlenko/Fermata) by Andrey Pavlenko.*
 
 ## Защо съществува
 
-Мултимедията на ATTO 2 DM-i не позволява инсталиране на външни приложения, а в движение пътниците не могат да гледат видео на дисплея. ATTO Media работи на телефона и използва Android Auto, който колата вече поддържа. В самата кола не се инсталира нищо.
+Мултимедията на ATTO 2 DM-i не позволява инсталиране на външни приложения, а в движение пътниците не могат да гледат видео на дисплея. ATTO 2 DM-i Media работи на телефона и използва Android Auto, който колата вече поддържа. В самата кола не се инсталира нищо.
 
 ```text
-ATTO Media (телефон) → Android Auto → aa-proxy-wireless (същият телефон) → дисплеят на колата
+ATTO 2 DM-i Media (телефон) → Android Auto → aa-proxy-wireless (същият телефон) → дисплеят на колата
 ```
 
 ## Какво прави
@@ -21,8 +23,8 @@ ATTO Media (телефон) → Android Auto → aa-proxy-wireless (същият
 - **ТВ:** M3U и Xtream списъци, програма и връщане назад, ако доставчикът го поддържа.
 - **Видео и музика:** файлове от телефона, мрежови папки и плейлисти.
 - **Уеб:** вграден браузър с отметки и блокиране на реклами.
-- **Цял екран в колата:** чрез ATTO Companion.
-- **Екранът на телефона в колата:** чрез ATTO Mirror.
+- **Цял екран в колата:** чрез ATTO 2 Companion.
+- **Екранът на телефона в колата:** чрез ATTO 2 Mirror.
 
 Тези възможности идват от Fermata. Пълното ѝ описание е в [docs/FERMATA.md](docs/FERMATA.md).
 
@@ -31,7 +33,7 @@ ATTO Media (телефон) → Android Auto → aa-proxy-wireless (същият
 | | Състояние |
 | --- | --- |
 | Самостоятелно приложение със собствено име, икона, подпис и обновяване | в кода |
-| Компилация на ATTO Media, ATTO Companion и ATTO Mirror | тече |
+| Компилация на ATTO 2 DM-i Media, ATTO 2 Companion и ATTO 2 Mirror | тече |
 | Проба в BYD ATTO 2 DM-i | предстои |
 | Настройки за дисплея на ATTO 2 DM-i | след пробата |
 | По-бърз достъп до ТВ в колата | след пробата |
@@ -40,7 +42,7 @@ ATTO Media (телефон) → Android Auto → aa-proxy-wireless (същият
 
 ## Инсталиране
 
-Още няма готово издание. Когато излезе, ще бъде в [Releases](https://github.com/sokkoban/atto-media/releases).
+Още няма готово издание. Когато излезе, ще бъде в [Releases](https://github.com/sokkoban/ATTO-2-DM-i-Media/releases).
 
 Нужни са:
 
@@ -53,6 +55,6 @@ ATTO Media (телефон) → Android Auto → aa-proxy-wireless (същият
 
 ## Произход и лиценз
 
-ATTO Media е форк на [Fermata](https://github.com/AndreyPavlenko/Fermata) 3.0.0 от Andrey Pavlenko, който е автор и на aa-proxy-wireless. Без неговата работа този проект нямаше да съществува. Можете да го подкрепите [тук](https://www.paypal.com/donate/?hosted_button_id=NP5Q3YDSCJ98N).
+ATTO 2 DM-i Media е форк на [Fermata](https://github.com/AndreyPavlenko/Fermata) 3.0.0 от Andrey Pavlenko, който е автор и на aa-proxy-wireless. Без неговата работа този проект нямаше да съществува. Можете да го подкрепите [тук](https://www.paypal.com/donate/?hosted_button_id=NP5Q3YDSCJ98N).
 
 Кодът е под [GPL-3.0](LICENSE). Авторските права върху Fermata са на Andrey Pavlenko, а върху промените от 2027 г. на sokkoban. Компонентите на трети страни са в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

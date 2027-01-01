@@ -11,7 +11,7 @@
         android:appCategory="game"
         android:enableOnBackInvokedCallback="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="ATTO Companion"
+        android:label="ATTO 2 Companion"
         android:theme="@android:style/Theme.Material.NoActionBar"
         tools:targetApi="37">
         <activity

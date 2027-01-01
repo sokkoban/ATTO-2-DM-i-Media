@@ -1,6 +1,6 @@
 <resources>
     <!-- Aplicación -->
-    <string name="app_name">ATTO Media</string>
+    <string name="app_name">ATTO 2 Media</string>
 
     <!-- Módulos -->
     <string name="module_folders">Carpetas</string>
@@ -54,7 +54,7 @@
     <string name="nav_voice">Voz IA</string>
     <string name="nav_exit">Salir</string>
     <string name="nav_cancel">Cancelar</string>
-    <string name="exit_confirm">¿Salir de ATTO Media?</string>
+    <string name="exit_confirm">¿Salir de ATTO 2 Media?</string>
 
     <!-- Carpetas -->
     <string name="folders_title">Carpetas</string>

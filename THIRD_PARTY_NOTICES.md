@@ -6,7 +6,7 @@ The full license texts are in [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.
 
 ## Source code
 
-The source code of ATTO Media, a modified version of Fermata, is in the [ATTO Media repository](https://github.com/sokkoban/atto-media). The source code of Fermata and the scripts that build it with all its components are in the [Fermata repository](https://github.com/AndreyPavlenko/Fermata), under the tag of each release. The source code of the components is available at no charge:
+The source code of ATTO 2 DM-i Media, a modified version of Fermata, is in the [ATTO 2 DM-i Media repository](https://github.com/sokkoban/ATTO-2-DM-i-Media). The source code of Fermata and the scripts that build it with all its components are in the [Fermata repository](https://github.com/AndreyPavlenko/Fermata), under the tag of each release. The source code of the components is available at no charge:
 
 - **JetBrains Runtime:** in the [JetBrains repository](https://github.com/JetBrains/JetBrainsRuntime), under the tag `jbr-release-<version>` with the version in [`depends/deps.txt`](depends/deps.txt).
 - **Native components:** at the Git URLs and commits in [`depends/deps.txt`](depends/deps.txt), with the changes in [`depends/patches`](depends/patches).

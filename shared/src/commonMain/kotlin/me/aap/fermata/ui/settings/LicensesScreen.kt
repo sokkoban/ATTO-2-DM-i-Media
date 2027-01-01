@@ -24,7 +24,7 @@ import me.aap.fermata.ui.component.LinkPreferenceRow
 import me.aap.fermata.ui.component.PreferenceScreen
 import org.jetbrains.compose.resources.stringResource
 
-internal const val SOURCE_URL = "https://github.com/sokkoban/atto-media"
+internal const val SOURCE_URL = "https://github.com/sokkoban/ATTO-2-DM-i-Media"
 
 @Composable
 fun LicensesScreen(onNavigateBack: () -> Unit) {

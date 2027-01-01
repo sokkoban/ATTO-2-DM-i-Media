@@ -41,7 +41,7 @@ class SettingsTest {
 		}
 		page("Network", "Host")
 		page("Log", "Search")
-		page("Licenses", "https://github.com/sokkoban/atto-media")
+		page("Licenses", "https://github.com/sokkoban/ATTO-2-DM-i-Media")
 		page("Addons", "Folders") {
 			page("AI Agent", "Provider")
 			page("Install from repository", "Add repository", "Repositories")

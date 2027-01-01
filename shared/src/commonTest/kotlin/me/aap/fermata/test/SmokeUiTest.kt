@@ -18,6 +18,6 @@ class SmokeUiTest {
 			Text(stringResource(Res.string.app_name))
 		}
 		onNodeWithText("smoke").assertExists()
-		onNodeWithText("ATTO Media").assertExists()
+		onNodeWithText("ATTO 2 Media").assertExists()
 	}
 }

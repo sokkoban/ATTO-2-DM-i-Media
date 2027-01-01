@@ -18,7 +18,7 @@ import me.aap.fermata.service.COMPANION
 import org.json.JSONArray
 import org.json.JSONObject
 
-const val RELEASE_REPO = "sokkoban/atto-media"
+const val RELEASE_REPO = "sokkoban/ATTO-2-DM-i-Media"
 const val CHECK_INTERVAL_MS = 24L * 60L * 60L * 1000L
 
 private const val LAST_CHECK = "last_update_check_ms"
@@ -30,9 +30,9 @@ private const val APK = "Fermata.apk"
 class ExtraApp(val packageName: String, val file: String, val name: String, val summary: Int)
 
 val EXTRA_APPS = listOf(
-	ExtraApp(COMPANION, "FermataCompanion", "ATTO Companion", R.string.auto_install_companion_summary),
-	ExtraApp("com.sokkoban.attomedia.mirror", "FermataMirror", "ATTO Mirror", R.string.auto_install_mirror_summary),
-	ExtraApp("com.sokkoban.attomedia.mirror.fs", "FermataMirrorFS", "ATTO Mirror FS", R.string.auto_install_mirror_fs_summary)
+	ExtraApp(COMPANION, "FermataCompanion", "ATTO 2 Companion", R.string.auto_install_companion_summary),
+	ExtraApp("com.sokkoban.attomedia.mirror", "FermataMirror", "ATTO 2 Mirror", R.string.auto_install_mirror_summary),
+	ExtraApp("com.sokkoban.attomedia.mirror.fs", "FermataMirrorFS", "ATTO 2 Mirror FS", R.string.auto_install_mirror_fs_summary)
 )
 
 /** [name] is the name of the app, [created] is the ISO 8601 UTC upload time. */
@@ -162,7 +162,7 @@ suspend fun checkForUpdates(context: Context, prefs: PrefStore, force: Boolean =
 
 			val self = context.packageName
 			val own = Build.SUPPORTED_ABIS.firstNotNullOfOrNull { abi ->
-				assets.builds(self, "ATTO Media", "Fermata", abi).ifEmpty { null }
+				assets.builds(self, "ATTO 2 Media", "Fermata", abi).ifEmpty { null }
 			}
 			listOfNotNull(own?.let { update(self, it) }) +
 				EXTRA_APPS.mapNotNull { update(it.packageName, assets.builds(it.packageName, it.name, it.file)) }

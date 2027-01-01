@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ATTO Media</string>
+    <string name="app_name">ATTO 2 Media</string>
     <string name="module_folders">ថតឯកសារ</string>
     <string name="module_favourites">ចំណូលចិត្ត</string>
     <string name="module_playlists">បញ្ជីចាក់</string>
@@ -50,7 +50,7 @@
     <string name="nav_voice">សំឡេង AI</string>
     <string name="nav_exit">ចាកចេញ</string>
     <string name="nav_cancel">បោះបង់</string>
-    <string name="exit_confirm">ចាកចេញពី ATTO Media ឬ?</string>
+    <string name="exit_confirm">ចាកចេញពី ATTO 2 Media ឬ?</string>
 
     <string name="folders_title">ថតឯកសារ</string>
     <string name="folders_empty">មិនទាន់បានបន្ថែមថតឯកសារទេ</string>
