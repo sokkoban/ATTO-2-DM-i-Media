@@ -224,13 +224,8 @@ private suspend fun startupPrompt(context: Context, prefs: PrefStore): Prompt? {
 		// The first successful setup only, not every update.
 		isAa -> Prompt.Done.takeIf { old.preferredMethod == null && s.preferredMethod != null }
 
-		s.dontAskAgain -> null
-
-		resolveUiState(Build.VERSION.SDK_INT, false, s).mode == UiMode.UNSUPPORTED -> Prompt.Unsupported
-
-		s.classicStripped -> Prompt.Stripped
-
-		else -> Prompt.Setup
+		// aa-proxy-wireless makes the app visible without reinstalling it, so the user is not asked to.
+		else -> null
 	}
 }
 

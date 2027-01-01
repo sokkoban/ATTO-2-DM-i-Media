@@ -48,7 +48,7 @@ ATTO 2 DM-i Media (телефон) → Android Auto → aa-proxy-wireless (съ�
 
 - телефон с Android 11 или по-нов;
 - безжичен Android Auto в колата;
-- [aa-proxy-wireless](https://github.com/AndreyPavlenko/aa-proxy-wireless) с включена настройка „Video in motion“, за видео в движение.
+- [aa-proxy-wireless](https://github.com/AndreyPavlenko/aa-proxy-wireless) с включени настройки „Developer mode“ (включена е по подразбиране), за да се вижда приложението в колата, и „Video in motion“, за видео в движение.
 
 > [!WARNING]
 > Видеото в движение е само за пътниците и не бива да разсейва шофьора. Гледането на видео по време на шофиране е опасно и може да е незаконно.
