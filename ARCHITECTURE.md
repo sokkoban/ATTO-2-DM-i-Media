@@ -11,7 +11,7 @@ ATTO 2 Media (телефон) → Android Auto → aa-proxy-wireless (същия
 - **aa-proxy-wireless не се форкува.** Компилацията му иска Android Auto сертификати и ключове, които нямаме. Ползва се официалният APK; „Video in motion“ е настройка в него и по подразбиране е изключена.
 - **Сменен е само `applicationId`.** Същите имена са записани и в `EmbeddedUiService`, `AppUpdater`, `CompanionActivity`, `MirrorPrefs`, `Mirror` и манифестите; сменят се заедно.
 - **`rootProject.name` остава `Fermata`**, защото от него идват имената на файла с настройки и папките. Видимото име е `app_name`.
-- **Имената на APK файловете остават `Fermata*`**, защото `AppUpdater` и тестовете му разпознават версиите по тях.
+- **APK файловете носят нашето име** (`ATTO-2-DM-i-Media-<версия>-<abi>.apk`, `ATTO-2-Companion-…`, `ATTO-2-Mirror-…`, `ATTO-2-Mirror-FS-…`), за да е ясно чие е приложението още при изтеглянето. Името трябва да съвпада на четири места: `androidApp/build.gradle.kts`, `android.yml`, `build.sh` и `AppUpdater` (с теста му), иначе обновяването не намира файла.
 
 ## Компилация и подпис
 GitHub Actions, `android.yml`. Ключът е в GitHub secrets (`ANDROID_*`). Без тях се подписва с публичния тестов ключ на upstream. При смяна на ключа инсталираното приложение трябва да се изтрие.

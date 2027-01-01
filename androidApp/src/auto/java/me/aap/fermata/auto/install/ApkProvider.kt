@@ -63,7 +63,7 @@ class ApkProvider : ContentProvider() {
 
 	companion object {
 		const val APK_MIME = "application/vnd.android.package-archive"
-		private const val NAME = "Fermata.apk"
+		private const val NAME = "ATTO-2-DM-i-Media.apk"
 		private const val SELF = "/self"
 		private const val UPDATE = "/update"
 

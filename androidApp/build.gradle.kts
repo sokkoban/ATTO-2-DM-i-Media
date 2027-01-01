@@ -157,7 +157,7 @@ if (abis != null) {
 						it.filterType == com.android.build.api.variant.FilterConfiguration.FilterType.ABI
 					}.identifier
 			(o as com.android.build.api.variant.impl.VariantOutputImpl).outputFileName.set(
-				"Fermata-${rootProject.version}-$abi.apk"
+				"ATTO-2-DM-i-Media-${rootProject.version}-$abi.apk"
 			)
 		}
 	}

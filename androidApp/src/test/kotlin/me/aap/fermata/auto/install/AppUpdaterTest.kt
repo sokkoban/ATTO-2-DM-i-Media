@@ -48,37 +48,37 @@ class AppUpdaterTest {
 	fun releaseAsset() {
 		val abi = "arm64-v8a"
 		mapOf(
-			"Fermata-3.0.1-arm64-v8a.apk" to "3.0.1",
-			"Fermata-v3.0.1-arm64-v8a.apk" to "3.0.1",
-			"Fermata-3.0.1-1a2b3c4-arm64-v8a.apk" to "3.0.1-1a2b3c4",
-			"Fermata-3.0.1-preview-arm64-v8a.apk" to "3.0.1-preview",
-			"Fermata-3.0.1-beta.1-1a2b3c4-arm64-v8a.apk" to "3.0.1-beta.1-1a2b3c4"
-		).forEach { (name, version) -> assertEquals(version, assetVersion(name, "Fermata", abi)) }
+			"ATTO-2-DM-i-Media-3.0.1-arm64-v8a.apk" to "3.0.1",
+			"ATTO-2-DM-i-Media-v3.0.1-arm64-v8a.apk" to "3.0.1",
+			"ATTO-2-DM-i-Media-3.0.1-1a2b3c4-arm64-v8a.apk" to "3.0.1-1a2b3c4",
+			"ATTO-2-DM-i-Media-3.0.1-preview-arm64-v8a.apk" to "3.0.1-preview",
+			"ATTO-2-DM-i-Media-3.0.1-beta.1-1a2b3c4-arm64-v8a.apk" to "3.0.1-beta.1-1a2b3c4"
+		).forEach { (name, version) -> assertEquals(version, assetVersion(name, "ATTO-2-DM-i-Media", abi)) }
 		listOf(
-			"FermataCompanion-3.0.1.apk",
-			"FermataCompanion-3.0.1-arm64-v8a.apk",
-			"Fermata-3.0.1-armeabi-v7a.apk",
-			"Fermata-3.0.1-arm64-v8a.aab",
-			"Fermata-3.0-arm64-v8a.apk"
-		).forEach { assertNull(assetVersion(it, "Fermata", abi), it) }
-		assertNull(assetVersion("Fermata-3.0.1-x86.apk", "Fermata", "x86_64"))
-		assertEquals("3.0.1", assetVersion("Fermata-3.0.1-x86_64.apk", "Fermata", "x86_64"))
+			"ATTO-2-Companion-3.0.1.apk",
+			"ATTO-2-Companion-3.0.1-arm64-v8a.apk",
+			"ATTO-2-DM-i-Media-3.0.1-armeabi-v7a.apk",
+			"ATTO-2-DM-i-Media-3.0.1-arm64-v8a.aab",
+			"ATTO-2-DM-i-Media-3.0-arm64-v8a.apk"
+		).forEach { assertNull(assetVersion(it, "ATTO-2-DM-i-Media", abi), it) }
+		assertNull(assetVersion("ATTO-2-DM-i-Media-3.0.1-x86.apk", "ATTO-2-DM-i-Media", "x86_64"))
+		assertEquals("3.0.1", assetVersion("ATTO-2-DM-i-Media-3.0.1-x86_64.apk", "ATTO-2-DM-i-Media", "x86_64"))
 	}
 
 	@Test
 	fun companionAsset() {
 		mapOf(
-			"FermataCompanion-3.0.1.apk" to "3.0.1",
-			"FermataCompanion-3.0.1-1a2b3c4.apk" to "3.0.1-1a2b3c4",
-			"FermataCompanion-1.0.0-preview.apk" to "1.0.0-preview",
-			"Fermata-3.0.1-1a2b3c4-arm64-v8a.apk" to null,
-			"FermataCompanion-3.0.1.aab" to null
-		).forEach { (name, version) -> assertEquals(version, assetVersion(name, "FermataCompanion", null)) }
+			"ATTO-2-Companion-3.0.1.apk" to "3.0.1",
+			"ATTO-2-Companion-3.0.1-1a2b3c4.apk" to "3.0.1-1a2b3c4",
+			"ATTO-2-Companion-1.0.0-preview.apk" to "1.0.0-preview",
+			"ATTO-2-DM-i-Media-3.0.1-1a2b3c4-arm64-v8a.apk" to null,
+			"ATTO-2-Companion-3.0.1.aab" to null
+		).forEach { (name, version) -> assertEquals(version, assetVersion(name, "ATTO-2-Companion", null)) }
 	}
 
 	@Test
 	fun ownPrefixOnly() {
-		val files = listOf("Fermata", "FermataCompanion", "FermataMirror", "FermataMirrorFS")
+		val files = listOf("ATTO-2-DM-i-Media", "ATTO-2-Companion", "ATTO-2-Mirror", "ATTO-2-Mirror-FS")
 		listOf(null, "arm64-v8a").forEach { abi ->
 			files.forEach { file ->
 				val name = "$file-3.0.1-1a2b3c4${abi?.let { "-$it" }.orEmpty()}.apk"

@@ -13,11 +13,11 @@ build_android() {
 
 	local out=build/release
 	rm -f dist/*.apk
-	cp "$out/androidApp/outputs/apk/release/Fermata-$version-arm64-v8a.apk" dist/
+	cp "$out/androidApp/outputs/apk/release/ATTO-2-DM-i-Media-$version-arm64-v8a.apk" dist/
 	# Without a signing key the names end with -release-unsigned.
-	cp "$out"/androidAppCompanion/outputs/apk/release/*-release*.apk "dist/FermataCompanion-$version.apk"
-	cp "$out"/androidMirrorApp/outputs/apk/auto/release/*-release*.apk "dist/FermataMirror-$version.apk"
-	cp "$out"/androidMirrorApp/outputs/apk/fs/release/*-release*.apk "dist/FermataMirrorFS-$version.apk"
+	cp "$out"/androidAppCompanion/outputs/apk/release/*-release*.apk "dist/ATTO-2-Companion-$version.apk"
+	cp "$out"/androidMirrorApp/outputs/apk/auto/release/*-release*.apk "dist/ATTO-2-Mirror-$version.apk"
+	cp "$out"/androidMirrorApp/outputs/apk/fs/release/*-release*.apk "dist/ATTO-2-Mirror-FS-$version.apk"
 }
 
 build_flatpak() {
