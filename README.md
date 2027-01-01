@@ -32,7 +32,7 @@ ATTO 2 DM-i Media (телефон) → Android Auto → aa-proxy-wireless (съ�
 | | Състояние |
 | --- | --- |
 | Самостоятелно приложение със собствено име, икона, подпис и обновяване | в кода |
-| Компилация на ATTO 2 DM-i Media, ATTO 2 Companion и ATTO 2 Mirror | тече |
+| Компилация и пробно издание за телефон | готово |
 | Проба в BYD ATTO 2 DM-i | предстои |
 | Настройки за дисплея на ATTO 2 DM-i | след пробата |
 | По-бърз достъп до ТВ в колата | предстои |
@@ -42,7 +42,7 @@ ATTO 2 DM-i Media (телефон) → Android Auto → aa-proxy-wireless (съ�
 
 ## Инсталиране
 
-Още няма готово издание. Когато излезе, ще бъде в [Releases](https://github.com/sokkoban/ATTO-2-DM-i-Media/releases).
+Има [пробно издание](https://github.com/sokkoban/ATTO-2-DM-i-Media/releases/tag/proba-1), което още не е пробвано в кола. Изтеглете APK файла от него на телефона и го отворете.
 
 Нужни са:
 
