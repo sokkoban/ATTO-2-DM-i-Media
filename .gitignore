@@ -6,6 +6,8 @@ build/
 plans/
 *.md
 !README.md
+!/CHANGELOG.md
+!/ARCHITECTURE.md
 !CONTRIBUTING.md
 !THIRD_PARTY_NOTICES.md
 !.github/pull_request_template.md

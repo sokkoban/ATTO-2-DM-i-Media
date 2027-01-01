@@ -1,4 +1,4 @@
-<p align="center"><img src="shared/src/commonMain/composeResources/drawable/ic_launcher.png" width="120" alt="ATTO 2 DM-i Media"></p>
+<p align="center"><img src="docs/icon.png" width="160" alt="ATTO 2 DM-i Media"></p>
 
 # ATTO 2 DM-i Media
 
