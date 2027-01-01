@@ -42,7 +42,7 @@ ATTO 2 DM-i Media (телефон) → Android Auto → aa-proxy-wireless (съ�
 
 ## Инсталиране
 
-Има [пробно издание](https://github.com/sokkoban/ATTO-2-DM-i-Media/releases/tag/proba-1), което още не е пробвано в кола. Изтеглете APK файла от него на телефона и го отворете.
+Има [пробно издание](https://github.com/sokkoban/ATTO-2-DM-i-Media/releases/tag/proba-2), което още не е пробвано в кола. Изтеглете APK файла от него на телефона и го отворете.
 
 Нужни са:
 
