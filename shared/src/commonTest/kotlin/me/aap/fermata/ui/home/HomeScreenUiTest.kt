@@ -48,7 +48,7 @@ class HomeScreenUiTest {
 
 	private val folders = launcher("Folders", LauncherGroup.Library)
 	private val search = launcher("Search", LauncherGroup.Addon)
-	private val tv = launcher("Tv", LauncherGroup.Library)
+	private val tv = launcher("TV", LauncherGroup.Library)
 	private val web = launcher("Web", LauncherGroup.Addon)
 	private val launchers = listOf(folders, search, tv, web)
 	private val song = Resume("song", "Song", null, null, false, "Folders", 1_000, 60_000)
@@ -68,7 +68,7 @@ class HomeScreenUiTest {
 		home()
 		val libs = bounds("MEDIA LIBRARIES").top
 		val addons = bounds("ADDONS & TOOLS").top
-		listOf("Folders", "Tv").forEach { assertTrue(bounds(it).top in libs..addons, it) }
+		listOf("Folders", "TV").forEach { assertTrue(bounds(it).top in libs..addons, it) }
 		listOf("Search", "Web").forEach { assertTrue(bounds(it).top > addons, it) }
 		onNodeWithText("CONTINUE PLAYING").assertDoesNotExist()
 	}
@@ -77,7 +77,7 @@ class HomeScreenUiTest {
 	fun cardOpensItsLauncher() = runComposeUiTest {
 		val opened = mutableListOf<Launcher>()
 		home(onOpen = { opened.add(it) })
-		onNodeWithText("Tv").performClick()
+		onNodeWithText("TV").performClick()
 		onNodeWithText("Web").performClick()
 		assertEquals(listOf(tv, web), opened)
 	}
@@ -107,7 +107,7 @@ class HomeScreenUiTest {
 				}
 			}
 		}
-		listOf("Song", "Folders", "Tv", "Search", "Web").forEach {
+		listOf("Song", "Folders", "TV", "Search", "Web").forEach {
 			onNodeWithText(it).requestFocus().assertIsFocused()
 			shown = false
 			onNodeWithText(it).assertDoesNotExist()
@@ -131,7 +131,7 @@ class HomeScreenUiTest {
 			}
 		}
 		drag("Search")
-		drag("Tv")
+		drag("TV")
 		assertEquals(listOf(0 to 2), moves)
 	}
 
@@ -166,7 +166,7 @@ class HomeScreenUiTest {
 			onNodeWithText("Song"),
 			onNodeWithContentDescription("Play"),
 			onNodeWithText("Folders"),
-			onNodeWithText("Tv"),
+			onNodeWithText("TV"),
 			onNodeWithText("Search"),
 			onNodeWithText("Web")
 		).forEach {
