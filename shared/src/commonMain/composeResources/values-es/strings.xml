@@ -54,7 +54,7 @@
     <string name="nav_voice">Voz IA</string>
     <string name="nav_exit">Salir</string>
     <string name="nav_cancel">Cancelar</string>
-    <string name="exit_confirm">¿Salir de Fermata?</string>
+    <string name="exit_confirm">¿Salir de ATTO Media?</string>
 
     <!-- Carpetas -->
     <string name="folders_title">Carpetas</string>

@@ -54,7 +54,7 @@
     <string name="nav_voice">Голосовой ИИ</string>
     <string name="nav_exit">Выйти</string>
     <string name="nav_cancel">Отмена</string>
-    <string name="exit_confirm">Выйти из Fermata?</string>
+    <string name="exit_confirm">Выйти из ATTO Media?</string>
 
     <!-- Folders screen -->
     <string name="folders_title">Папки</string>

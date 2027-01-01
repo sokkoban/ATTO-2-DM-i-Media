@@ -54,7 +54,7 @@
     <string name="nav_voice">Głosowe AI</string>
     <string name="nav_exit">Wyjdź</string>
     <string name="nav_cancel">Anuluj</string>
-    <string name="exit_confirm">Zamknąć aplikację Fermata?</string>
+    <string name="exit_confirm">Zamknąć aplikację ATTO Media?</string>
 
     <!-- Foldery -->
     <string name="folders_title">Foldery</string>

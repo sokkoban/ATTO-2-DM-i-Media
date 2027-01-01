@@ -51,7 +51,7 @@
     <string name="nav_voice">Sesli asistan</string>
     <string name="nav_exit">Çık</string>
     <string name="nav_cancel">İptal</string>
-    <string name="exit_confirm">Fermata’dan çıkılsın mı?</string>
+    <string name="exit_confirm">ATTO Media’dan çıkılsın mı?</string>
 
     <string name="folders_title">Klasörler</string>
     <string name="folders_empty">Henüz klasör eklenmedi</string>

@@ -156,8 +156,9 @@ val generateFiles =
 		val version = rootProject.version.toString()
 		val notice =
 			"""
-			${rootProject.name} ${libs.versions.appVersionName.get()}
+			ATTO Media, based on Fermata ${libs.versions.appVersionName.get()}
 			Copyright (C) Andrey Pavlenko
+			Modifications copyright (C) 2027 sokkoban
 
 			This program is free software: you can redistribute it and/or modify it under the terms of the
 			GNU General Public License as published by the Free Software Foundation, either version 3 of the
@@ -168,7 +169,7 @@ val generateFiles =
 			General Public License for more details.
 
 			The source code of this version, to which the relative links below refer, is at
-			https://github.com/AndreyPavlenko/Fermata/tree/v${libs.versions.appVersionName.get()}
+			https://github.com/sokkoban/atto-media/tree/atto
 			""".trimIndent()
 		val texts = listOf("THIRD_PARTY_NOTICES.md", "LICENSE", "THIRD_PARTY_LICENSES.txt").map(rootProject::file)
 		inputs.property("version", version)

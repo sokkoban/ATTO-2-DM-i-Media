@@ -51,7 +51,7 @@
     <string name="nav_voice">音声AI</string>
     <string name="nav_exit">終了</string>
     <string name="nav_cancel">キャンセル</string>
-    <string name="exit_confirm">Fermataを終了しますか？</string>
+    <string name="exit_confirm">ATTO Mediaを終了しますか？</string>
 
     <string name="folders_title">フォルダ</string>
     <string name="folders_empty">フォルダがまだ追加されていません</string>

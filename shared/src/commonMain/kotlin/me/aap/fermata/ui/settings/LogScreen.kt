@@ -36,6 +36,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import fermata.shared.generated.resources.Res
+import fermata.shared.generated.resources.app_name
 import fermata.shared.generated.resources.ic_launcher
 import fermata.shared.generated.resources.log_search
 import fermata.shared.generated.resources.log_version
@@ -90,7 +91,7 @@ fun LogScreen(onNavigateBack: () -> Unit) {
 				Image(painterResource(Res.drawable.ic_launcher), null, Modifier.size(48.dp))
 				SelectionContainer(Modifier.padding(start = 16.dp)) {
 					Column {
-						Text(BuildConfig.APP_NAME, style = MaterialTheme.typography.titleMedium)
+						Text(stringResource(Res.string.app_name), style = MaterialTheme.typography.titleMedium)
 						Text(
 							stringResource(Res.string.log_version, version),
 							color = MaterialTheme.colorScheme.onSurfaceVariant,

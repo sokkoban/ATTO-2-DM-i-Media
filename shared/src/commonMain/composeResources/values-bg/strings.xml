@@ -174,6 +174,7 @@
     <string name="settings_group_playback">Възпроизвеждане и мултимедия</string>
     <string name="settings_group_services">Добавки и гласови услуги</string>
     <string name="settings_group_about">За приложението</string>
+    <string name="about_summary">Разработва се от sokkoban за BYD ATTO 2 DM-i. Базирано на Fermata от Andrey Pavlenko.</string>
     <string name="settings_theme">Тема</string>
     <string name="settings_theme_dark">Тъмна тема</string>
     <string name="theme_new">Нова тема</string>

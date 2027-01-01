@@ -54,7 +54,7 @@
     <string name="nav_voice">Voice AI</string>
     <string name="nav_exit">Exit</string>
     <string name="nav_cancel">Cancel</string>
-    <string name="exit_confirm">Exit Fermata?</string>
+    <string name="exit_confirm">Exit ATTO Media?</string>
 
     <!-- Folders screen -->
     <string name="folders_title">Folders</string>
@@ -174,6 +174,7 @@
     <string name="settings_group_playback">Playback &amp; Media</string>
     <string name="settings_group_services">Addons &amp; Voice Services</string>
     <string name="settings_group_about">About</string>
+    <string name="about_summary">Made by sokkoban for the BYD ATTO 2 DM-i. Based on Fermata by Andrey Pavlenko.</string>
     <string name="settings_theme">Theme</string>
     <string name="settings_theme_dark">Dark theme</string>
     <string name="theme_new">New theme</string>

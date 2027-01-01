@@ -51,7 +51,7 @@
     <string name="nav_voice">IA vocale</string>
     <string name="nav_exit">Esci</string>
     <string name="nav_cancel">Annulla</string>
-    <string name="exit_confirm">Uscire da Fermata?</string>
+    <string name="exit_confirm">Uscire da ATTO Media?</string>
 
     <string name="folders_title">Cartelle</string>
     <string name="folders_empty">Non hai ancora aggiunto cartelle</string>

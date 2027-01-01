@@ -51,7 +51,7 @@
     <string name="nav_voice">음성 AI</string>
     <string name="nav_exit">종료</string>
     <string name="nav_cancel">취소</string>
-    <string name="exit_confirm">Fermata를 종료하시겠습니까?</string>
+    <string name="exit_confirm">ATTO Media를 종료하시겠습니까?</string>
 
     <string name="folders_title">폴더</string>
     <string name="folders_empty">아직 추가한 폴더가 없습니다.</string>

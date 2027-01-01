@@ -51,7 +51,7 @@
     <string name="nav_voice">AI 語音助理</string>
     <string name="nav_exit">結束</string>
     <string name="nav_cancel">取消</string>
-    <string name="exit_confirm">要結束 Fermata 嗎？</string>
+    <string name="exit_confirm">要結束 ATTO Media 嗎？</string>
 
     <string name="folders_title">資料夾</string>
     <string name="folders_empty">尚未新增資料夾</string>

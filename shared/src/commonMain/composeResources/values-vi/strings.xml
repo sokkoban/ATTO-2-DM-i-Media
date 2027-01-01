@@ -54,7 +54,7 @@
     <string name="nav_voice">Giọng nói AI</string>
     <string name="nav_exit">Thoát</string>
     <string name="nav_cancel">Hủy</string>
-    <string name="exit_confirm">Thoát Fermata?</string>
+    <string name="exit_confirm">Thoát ATTO Media?</string>
 
     <!-- Thư mục -->
     <string name="folders_title">Thư mục</string>

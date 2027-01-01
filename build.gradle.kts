@@ -38,7 +38,7 @@ extra.set(
 	}
 )
 
-extra.set("donate", gradle.startParameter.taskNames.none { it.substringAfterLast(':').startsWith("bundle") })
+extra.set("donate", false)
 
 /** Optional native modules of cmake/modules.cmake. -Pdisable=a[,b] drops them; all are on by default. */
 val modules = listOf("piper", "parakeet", "smb", "vulkan")

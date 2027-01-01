@@ -51,7 +51,7 @@
     <string name="nav_voice">IA vocale</string>
     <string name="nav_exit">Quitter</string>
     <string name="nav_cancel">Annuler</string>
-    <string name="exit_confirm">Quitter Fermata ?</string>
+    <string name="exit_confirm">Quitter ATTO Media ?</string>
 
     <string name="folders_title">Dossiers</string>
     <string name="folders_empty">Aucun dossier ajouté pour le moment</string>

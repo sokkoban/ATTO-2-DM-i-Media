@@ -51,7 +51,7 @@
     <string name="nav_voice">Sprach-KI</string>
     <string name="nav_exit">Beenden</string>
     <string name="nav_cancel">Abbrechen</string>
-    <string name="exit_confirm">Fermata beenden?</string>
+    <string name="exit_confirm">ATTO Media beenden?</string>
 
     <string name="folders_title">Ordner</string>
     <string name="folders_empty">Noch keine Ordner hinzugefügt</string>

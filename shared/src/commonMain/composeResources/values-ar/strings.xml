@@ -51,7 +51,7 @@
     <string name="nav_voice">المساعد الصوتي</string>
     <string name="nav_exit">خروج</string>
     <string name="nav_cancel">إلغاء</string>
-    <string name="exit_confirm">هل تريد الخروج من Fermata؟</string>
+    <string name="exit_confirm">هل تريد الخروج من ATTO Media؟</string>
 
     <string name="folders_title">المجلدات</string>
     <string name="folders_empty">لم تُضف أي مجلدات بعد</string>

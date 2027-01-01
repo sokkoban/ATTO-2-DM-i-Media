@@ -17,6 +17,7 @@ import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.Extension
 import androidx.compose.material.icons.filled.Gavel
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Keyboard
 import androidx.compose.material.icons.filled.Lan
 import androidx.compose.material.icons.filled.Language
@@ -33,10 +34,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
 import fermata.shared.generated.resources.Res
+import fermata.shared.generated.resources.about_summary
+import fermata.shared.generated.resources.app_name
 import fermata.shared.generated.resources.donate
 import fermata.shared.generated.resources.donate_summary
 import fermata.shared.generated.resources.downloads
@@ -163,6 +167,12 @@ fun SettingsScreen(
 			}
 		}
 		PreferenceGroup(stringResource(Res.string.settings_group_about)) {
+			val uri = LocalUriHandler.current
+			LinkPreferenceRow(
+				Icons.Filled.Info,
+				stringResource(Res.string.app_name),
+				stringResource(Res.string.about_summary)
+			) { uri.openUri(SOURCE_URL) }
 			LinkPreferenceRow(Icons.AutoMirrored.Filled.Subject, stringResource(Res.string.settings_log)) { onOpen(LogRoute) }
 			LinkPreferenceRow(Icons.Filled.Gavel, stringResource(Res.string.settings_licenses)) { onOpen(LicensesRoute) }
 			if (BuildConfig.DONATE) {
