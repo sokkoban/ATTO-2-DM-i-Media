@@ -7,6 +7,11 @@
     <string name="module_favourites">Favourites</string>
     <string name="module_playlists">Playlists</string>
     <string name="module_tv">TV</string>
+    <string name="module_media">Media</string>
+    <string name="module_ai">AI Agent</string>
+    <string name="module_navhints">Navigation hints</string>
+    <string name="module_speedcam">Speed cameras</string>
+    <string name="module_auto_install">Android Auto install</string>
     <string name="module_youtube">YouTube</string>
     <string name="browser_address">Search or enter address</string>
     <string name="browser_back">Back</string>

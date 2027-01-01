@@ -85,6 +85,7 @@ import me.aap.fermata.ui.component.LinkPreferenceRow
 import me.aap.fermata.ui.component.PreferenceGroup
 import me.aap.fermata.ui.component.PreferenceRow
 import me.aap.fermata.ui.component.PreferenceScreen
+import me.aap.fermata.ui.component.addonTitle
 import me.aap.fermata.ui.excludeKeyBindingsOnFocus
 import me.aap.fermata.ui.focusOnOpen
 import org.jetbrains.compose.resources.stringResource
@@ -156,9 +157,10 @@ fun AddonsScreen(addons: AddonManager, onOpenPage: (Route) -> Unit, onNavigateBa
 		all.forEach { a ->
 			val settings = pages.firstOrNull { it.addon == a.id }?.route
 			val edit = installer?.editRoute(a)
+			val title = addonTitle(a.id, a.name)
 			PreferenceRow(
 				leading = { LauncherIcon(a.icon, null, MaterialTheme.colorScheme.primary, Modifier.size(20.dp)) },
-				title = a.name,
+				title = title,
 				summary =
 					listOf(a.version, installer?.kind(a) ?: stringResource(Res.string.addons_builtin))
 						.filter(String::isNotEmpty)
@@ -202,7 +204,7 @@ fun AddonsScreen(addons: AddonManager, onOpenPage: (Route) -> Unit, onNavigateBa
 								Icon(Icons.Filled.Settings, stringResource(Res.string.addons_settings))
 							}
 						}
-						Switch(a in active, { addons.setEnabled(a, it) }, Modifier.semantics { contentDescription = a.name })
+						Switch(a in active, { addons.setEnabled(a, it) }, Modifier.semantics { contentDescription = title })
 					}
 				}
 			)
@@ -282,7 +284,7 @@ fun AddonsScreen(addons: AddonManager, onOpenPage: (Route) -> Unit, onNavigateBa
 				}) { Text(stringResource(Res.string.addons_uninstall)) }
 			},
 			dismissButton = { TextButton({ uninstalling = null }) { Text(stringResource(Res.string.addons_cancel)) } },
-			text = { Text(stringResource(Res.string.addons_uninstall_confirm, a.name)) }
+			text = { Text(stringResource(Res.string.addons_uninstall_confirm, addonTitle(a.id, a.name))) }
 		)
 	}
 }

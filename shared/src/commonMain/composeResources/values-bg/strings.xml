@@ -7,6 +7,11 @@
     <string name="module_favourites">Любими</string>
     <string name="module_playlists">Плейлисти</string>
     <string name="module_tv">Телевизия</string>
+    <string name="module_media">Медия</string>
+    <string name="module_ai">AI асистент</string>
+    <string name="module_navhints">Навигационни указания</string>
+    <string name="module_speedcam">Камери за скорост</string>
+    <string name="module_auto_install">Инсталиране за Android Auto</string>
     <string name="module_youtube">YouTube</string>
     <string name="browser_address">Търсете или въведете адрес</string>
     <string name="browser_back">Назад</string>

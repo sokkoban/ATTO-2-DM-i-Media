@@ -156,7 +156,7 @@ fun NavigationShell(
 	val dests =
 		listOf(Dest(null, stringResource(Res.string.nav_home), { Icon(Icons.Filled.Home, null) }, select(null))) +
 			shown.map { l ->
-				Dest(l.id, l.title, { LauncherIcon(l.icon, null, LocalContentColor.current, Modifier.size(24.dp)) }, select(l.id))
+				Dest(l.id, addonTitle(l.id, l.title), { LauncherIcon(l.icon, null, LocalContentColor.current, Modifier.size(24.dp)) }, select(l.id))
 			}
 	// The system stack also holds non-Settings pages (e.g. the log): Settings is selected only over its own root.
 	val system = current == Navigator.SYSTEM

@@ -90,6 +90,7 @@ import me.aap.fermata.ui.component.DropdownMenu
 import me.aap.fermata.ui.component.FermataTopBar
 import me.aap.fermata.ui.component.LauncherIcon
 import me.aap.fermata.ui.component.LocalAppMenu
+import me.aap.fermata.ui.component.addonTitle
 import me.aap.fermata.ui.component.rememberCover
 import me.aap.fermata.ui.controls.PanelCover
 import me.aap.fermata.ui.focusRing
@@ -446,7 +447,7 @@ private fun LibraryCard(
 			}
 		)
 		Text(
-			l.title,
+			addonTitle(l.id, l.title),
 			style = if (spacious) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium,
 			maxLines = 1,
 			overflow = TextOverflow.Ellipsis
@@ -472,7 +473,12 @@ private fun AddonPill(l: Launcher, shape: Shape, onClick: () -> Unit, onLongClic
 			verticalAlignment = Alignment.CenterVertically
 		) {
 			IconTile(l, MaterialTheme.colorScheme.primary, 36.dp)
-			Text(l.title, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+			Text(
+				addonTitle(l.id, l.title),
+				style = MaterialTheme.typography.titleSmall,
+				maxLines = 1,
+				overflow = TextOverflow.Ellipsis
+			)
 		}
 	}
 
