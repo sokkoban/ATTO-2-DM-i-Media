@@ -1,6 +1,6 @@
 <resources>
     <!-- Aplicación -->
-    <string name="app_name">Fermata</string>
+    <string name="app_name">ATTO Media</string>
 
     <!-- Módulos -->
     <string name="module_folders">Carpetas</string>

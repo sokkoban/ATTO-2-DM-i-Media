@@ -1,6 +1,6 @@
 <resources>
     <!-- App -->
-    <string name="app_name">Fermata</string>
+    <string name="app_name">ATTO Media</string>
 
     <!-- Modules -->
     <string name="module_folders">Папки</string>
@@ -54,7 +54,7 @@
     <string name="nav_voice">Гласов ИИ</string>
     <string name="nav_exit">Изход</string>
     <string name="nav_cancel">Отказ</string>
-    <string name="exit_confirm">Изход от Fermata?</string>
+    <string name="exit_confirm">Изход от ATTO Media?</string>
 
     <!-- Folders screen -->
     <string name="folders_title">Папки</string>

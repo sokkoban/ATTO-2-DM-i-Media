@@ -19,7 +19,7 @@ object MirrorPrefs {
 		val pm = Mirror.ctx.packageManager
 		val app = { pkg: String -> pm.getLaunchIntentForPackage(pkg)?.component }
 		listOfNotNull(
-			app("me.aap.fermata.aa") ?: app("me.aap.fermata"),
+			app("com.sokkoban.attomedia.aa") ?: app("com.sokkoban.attomedia"),
 			app("com.google.android.apps.maps"),
 			app("com.google.android.youtube"),
 			app("com.android.chrome")

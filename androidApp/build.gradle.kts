@@ -6,6 +6,7 @@ plugins {
 }
 
 val packageId = "me.aap.fermata"
+val appId = "com.sokkoban.attomedia"
 val auto = rootProject.extra["auto"] as Boolean
 
 @Suppress("UNCHECKED_CAST")
@@ -43,7 +44,7 @@ android {
 	}
 
 	defaultConfig {
-		applicationId = if (auto) "$packageId.aa" else packageId
+		applicationId = if (auto) "$appId.aa" else appId
 		resValue("string", "search_authority", "$applicationId.search")
 
 		// whisper.cpp on 32-bit ARM is unusably slow and FFmpeg's ASM is only

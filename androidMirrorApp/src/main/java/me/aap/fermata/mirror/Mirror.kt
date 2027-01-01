@@ -52,7 +52,7 @@ sealed interface MirrorState {
 
 /** The mirroring session: from [start] (Starting) to [stop]; Idle, NoAccessibility, Denied, Failed: no session. */
 object Mirror {
-	private const val ACTION_TAKEOVER = "me.aap.fermata.mirror.TAKEOVER"
+	private const val ACTION_TAKEOVER = "com.sokkoban.attomedia.mirror.TAKEOVER"
 
 	/** A Back that comes to the car window within this time after [back] is that one. */
 	private const val MISS_TIME = 300L

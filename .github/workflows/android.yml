@@ -1,6 +1,9 @@
 name: Android
 
 on:
+  push:
+    branches: [atto]
+    paths-ignore: ['**/*.md']
   workflow_dispatch:
     inputs:
       arm64-v8a:
@@ -32,6 +35,9 @@ permissions:
 
 jobs:
   apk:
+    concurrency:
+      group: android-${{ github.ref }}
+      cancel-in-progress: true
     runs-on: ubuntu-26.04
     timeout-minutes: 350
     steps:
@@ -43,7 +49,7 @@ jobs:
       - name: Select artifacts
         env:
           ARM64: ${{ github.event_name != 'workflow_dispatch' || inputs.arm64-v8a }}
-          X86_64: ${{ github.event_name != 'workflow_dispatch' || inputs.x86_64 }}
+          X86_64: ${{ github.event_name != 'push' && (github.event_name != 'workflow_dispatch' || inputs.x86_64) }}
           COMPANION: ${{ github.event_name != 'workflow_dispatch' || inputs.companion }}
           MIRROR: ${{ github.event_name != 'workflow_dispatch' || inputs.mirror }}
         run: |

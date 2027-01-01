@@ -45,9 +45,9 @@
         <!-- The localized labels quoted by the Wireless debugging guide. -->
         <package android:name="com.android.settings" />
         <!-- The apps updated by AppUpdater. -->
-        <package android:name="me.aap.fermata.companion" />
-        <package android:name="me.aap.fermata.mirror" />
-        <package android:name="me.aap.fermata.mirror.fs" />
+        <package android:name="com.sokkoban.attomedia.companion" />
+        <package android:name="com.sokkoban.attomedia.mirror" />
+        <package android:name="com.sokkoban.attomedia.mirror.fs" />
         <!-- APK install handlers, see ApkProvider. -->
         <intent>
             <action android:name="android.intent.action.INSTALL_PACKAGE" />

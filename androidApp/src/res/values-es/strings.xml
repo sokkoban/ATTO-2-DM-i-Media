@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Fermata</string>
+    <string name="app_name">ATTO Media</string>
     <string name="media_service_name">Servicio multimedia de Fermata</string>
     <string name="mediastore_folders">Carpetas</string>
     <string name="mediastore_albums">Álbumes</string>

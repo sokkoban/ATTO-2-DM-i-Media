@@ -1,3 +1,5 @@
+> **ATTO Media** е променена версия на Fermata за BYD ATTO 2 DM-i (от 2027-01-01). Виж [ARCHITECTURE.md](ARCHITECTURE.md) и [CHANGELOG.md](CHANGELOG.md). Оригиналът е на Andrey Pavlenko, GPL-3.0.
+
 # Fermata
 
 [![Download](https://img.shields.io/github/v/release/AndreyPavlenko/Fermata?include_prereleases&label=Download&logo=github&style=for-the-badge)](https://github.com/AndreyPavlenko/Fermata/releases)

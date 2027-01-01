@@ -45,7 +45,7 @@ import me.aap.fermata.core.util.Log
 import me.aap.fermata.ui.component.FocusedWindow
 import me.aap.fermata.ui.component.LocalCarKeyboard
 
-internal const val COMPANION = "me.aap.fermata.companion"
+internal const val COMPANION = "com.sokkoban.attomedia.companion"
 
 class EmbeddedUiService :
 	Service(),

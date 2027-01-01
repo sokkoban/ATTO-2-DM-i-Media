@@ -4,7 +4,7 @@ plugins {
 
 android {
 	namespace = "me.aap.fermata.companion"
-	defaultConfig.applicationId = namespace
+	defaultConfig.applicationId = "com.sokkoban.attomedia.companion"
 	sourceSets["main"].kotlin.directories += "../shared/src/immersive/java"
 	// Only the legal texts of :shared, which is not used here.
 	sourceSets["main"].assets.directories +=

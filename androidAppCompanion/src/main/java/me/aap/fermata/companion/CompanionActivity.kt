@@ -102,7 +102,7 @@ class CompanionActivity : Activity() {
 						override fun surfaceCreated(holder: SurfaceHolder) {
 							if (bound) return
 							bound =
-								listOf("me.aap.fermata.aa", "me.aap.fermata").any {
+								listOf("com.sokkoban.attomedia.aa", "com.sokkoban.attomedia").any {
 									bindService(
 										Intent().setClassName(it, "me.aap.fermata.service.EmbeddedUiService"),
 										connection,

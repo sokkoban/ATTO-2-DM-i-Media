@@ -8,7 +8,7 @@ val sharedDir = project(":shared").projectDir
 
 android {
 	namespace = "me.aap.fermata.mirror"
-	defaultConfig.applicationId = namespace
+	defaultConfig.applicationId = "com.sokkoban.attomedia.mirror"
 	buildFeatures.resValues = true
 
 	// Of :shared, not used here: the Piper and other data. The string resources are *.cvr.
@@ -26,13 +26,13 @@ android {
 	flavorDimensions += "mode"
 	productFlavors {
 		create("auto") {
-			resValue("string", "app_name", "Fermata Mirror")
+			resValue("string", "app_name", "ATTO Mirror")
 			resValue("color", "ic_launcher_background", "#00897B")
 			proguardFile(sharedDir.resolve("src/auto/rules.pro"))
 		}
 		create("fs") {
 			applicationIdSuffix = ".fs"
-			resValue("string", "app_name", "FS Fermata Mirror")
+			resValue("string", "app_name", "ATTO Mirror FS")
 			resValue("color", "ic_launcher_background", "#8E24AA")
 		}
 	}
