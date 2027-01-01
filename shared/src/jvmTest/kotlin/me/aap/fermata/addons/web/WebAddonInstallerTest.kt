@@ -195,6 +195,22 @@ class WebAddonInstallerTest {
 		}
 	}
 
+	@Test
+	fun youTubeTileIsReplacedAndOfferedAgain() = runTest {
+		val mgr = manager()
+		val i = WebAddonInstaller(mgr)
+		i.offerYouTube()
+		assertEquals(YouTubeSetupRoute, mgr.launchers.value.single().root)
+		val json =
+			"""{"id":"youtube","api":1,"name":"YouTube","site":{"entry":"https://a.example.com","origins":["*.example.com"]}}"""
+		val a = i.install(i.read(zip(mapOf("addon.json" to json))))
+		i.offerYouTube()
+		assertEquals(listOf(a), mgr.all.value)
+		assertEquals(WebAddonRoute("youtube"), mgr.launchers.value.single().root)
+		i.uninstall(a)
+		assertEquals(YouTubeSetupRoute, mgr.launchers.value.single().root)
+	}
+
 	private val store = mutableMapOf<String, String>()
 
 	private val m =

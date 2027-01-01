@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="auto_install_title">Android Auto install &amp; updates</string>
     <string name="auto_install_aa">Android Auto</string>
     <string name="auto_install_visible">Visible in Android Auto</string>
-    <string name="auto_install_not_visible">Not visible in Android Auto</string>
+    <string name="auto_install_not_visible">Not installed from Google Play</string>
+    <string name="auto_install_not_needed" tools:ignore="MissingTranslation">Nothing to do here if you use “Connect to the car” on the home screen. The reinstall below is only a fallback and is not needed for TV and music.</string>
     <string name="auto_install_source">Installer: %1$s, initiated by: %2$s</string>
     <string name="auto_install_unknown">unknown</string>
     <string name="auto_install_split">Installed as a split APK, which cannot be reinstalled. Install the standalone release APK.</string>
@@ -12,7 +13,7 @@
     <string name="auto_install_done_text">Android Auto can now show ATTO 2 Media. If the phone is connected to the car, reconnect it.</string>
     <string name="auto_install_retry">Retry standard reinstall</string>
     <string name="auto_install_classic">Reinstall for Android Auto</string>
-    <string name="auto_install_classic_summary">Recommended. Tap Update when Android asks, then open ATTO 2 Media again.</string>
+    <string name="auto_install_classic_summary">Tap Update when Android asks, then open ATTO 2 Media again.</string>
     <string name="auto_install_adb">Reinstall via Wireless debugging</string>
     <string name="auto_install_adb_summary">Step-by-step guide. Use it if the standard reinstall does not help.</string>
     <string name="auto_install_adb_failed">This device rejected the installation via Wireless debugging. Use the standard reinstall.</string>

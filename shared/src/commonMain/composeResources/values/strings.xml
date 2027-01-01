@@ -12,6 +12,7 @@
     <string name="module_navhints">Navigation hints</string>
     <string name="module_speedcam">Speed cameras</string>
     <string name="module_auto_install">Android Auto install</string>
+    <string name="module_car_setup">Connect to the car</string>
     <string name="module_youtube">YouTube</string>
     <string name="browser_address">Search or enter address</string>
     <string name="browser_back">Back</string>
@@ -452,6 +453,8 @@
     <string name="addons_consent_replaces">Replaces the installed addon %1$s</string>
     <string name="addons_consent_wipes">Its settings, secrets and data will be deleted</string>
     <string name="addons_open_external_link">Open external link?</string>
+    <string name="youtube_setup_text">YouTube needs a free add-on by the author of Fermata. It is added once; after that this tile opens YouTube directly.</string>
+    <string name="youtube_setup_add">Add YouTube</string>
     <string name="error_generic">Something went wrong</string>
     <string name="error_message">Something went wrong: %1$s</string>
     <string name="ai_new_chat">New chat</string>

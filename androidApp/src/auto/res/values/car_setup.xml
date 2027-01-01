@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="car_setup_title">Connect to the car</string>
+    <string name="car_setup_intro">Four steps on the phone. Nothing is installed in the car. The phone must already be paired with the car over Bluetooth.</string>
+    <string name="car_setup_install">Install the helper app</string>
+    <string name="car_setup_install_text">AA Proxy Wireless by Andrey Pavlenko connects the phone to the car. Tap the button, then “Install” when Android asks.</string>
+    <string name="car_setup_install_action">Install</string>
+    <string name="car_setup_proxy">Set up the helper app</string>
+    <string name="car_setup_proxy_text">Open it and:\n• tap “Grant permissions” and allow everything;\n• under “Choose your car”, select the car;\n• tap “Enable auto-start”;\n• turn on “Video in motion”, for the passengers only;\n• leave “Developer mode” on.\nThen come back here and tap “Done”.</string>
+    <string name="car_setup_proxy_action">Open the helper app</string>
+    <string name="car_setup_wireless">Turn off the built-in wireless connection</string>
+    <string name="car_setup_wireless_text">In the Android Auto settings:\n• scroll to the bottom and tap “Version” 10 times, then confirm;\n• open the ⋮ menu at the top right and choose “Developer settings”;\n• turn off “Wireless Android Auto”.\nThen come back here and tap “Done”. To use Android Auto without the helper app again, turn it back on.</string>
+    <string name="car_setup_aa_action">Open Android Auto</string>
+    <string name="car_setup_server">Start the connection</string>
+    <string name="car_setup_server_text">In the Android Auto settings, open the ⋮ menu at the top right and choose “Start head unit server”. Come back here: the step is checked automatically. It may be needed again before a drive, for example after restarting the phone.</string>
+    <string name="car_setup_confirm">Done</string>
+    <string name="car_setup_ready">Everything is ready. Get in the car with Bluetooth and Wi-Fi turned on. If the car asks whether to use this phone for Android Auto, accept.</string>
+    <string name="car_setup_on_phone">Open this page on the phone.</string>
+    <string name="car_setup_open_failed">The app could not be opened. Check that it is installed and enabled.</string>
+</resources>

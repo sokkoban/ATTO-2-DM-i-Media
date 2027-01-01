@@ -433,6 +433,7 @@ private fun AutoInstallScreen(prefs: PrefStore) {
 		stringResource(if (aa) R.string.auto_install_visible else R.string.auto_install_not_visible),
 		summary = stringResource(R.string.auto_install_source, s.installing ?: unknown, s.initiating ?: unknown)
 	)
+	if (!aa) PreferenceNote(stringResource(R.string.auto_install_not_needed))
 	message?.let { PreferenceNote(it, true) }
 	when {
 		aa -> Unit
@@ -459,7 +460,7 @@ private fun AutoInstallScreen(prefs: PrefStore) {
 				)
 			}
 			if (ui.showAdbOption) {
-				if (guide == REINSTALL || (guide == null && ui.mode == UiMode.ADB)) {
+				if (guide == REINSTALL) {
 					Guide { reinstall(true) }
 				} else {
 					LinkPreferenceRow(

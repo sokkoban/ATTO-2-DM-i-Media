@@ -5,6 +5,7 @@ import fermata.shared.generated.resources.Res
 import fermata.shared.generated.resources.module_ai
 import fermata.shared.generated.resources.module_auto_install
 import fermata.shared.generated.resources.module_browser
+import fermata.shared.generated.resources.module_car_setup
 import fermata.shared.generated.resources.module_folders
 import fermata.shared.generated.resources.module_media
 import fermata.shared.generated.resources.module_navhints
@@ -19,6 +20,7 @@ private val titles: Map<String, StringResource> = mapOf(
 	"ai" to Res.string.module_ai,
 	"auto_install" to Res.string.module_auto_install,
 	"browser" to Res.string.module_browser,
+	"car_setup" to Res.string.module_car_setup,
 	"folders" to Res.string.module_folders,
 	"mediastore" to Res.string.module_media,
 	"navhints" to Res.string.module_navhints,

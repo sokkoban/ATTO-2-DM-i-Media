@@ -12,6 +12,7 @@
     <string name="module_navhints">Навигационни указания</string>
     <string name="module_speedcam">Камери за скорост</string>
     <string name="module_auto_install">Инсталиране за Android Auto</string>
+    <string name="module_car_setup">Свързване с колата</string>
     <string name="module_youtube">YouTube</string>
     <string name="browser_address">Търсете или въведете адрес</string>
     <string name="browser_back">Назад</string>
@@ -452,6 +453,8 @@
     <string name="addons_consent_replaces">Заменя инсталираната добавка „%1$s“</string>
     <string name="addons_consent_wipes">Настройките, ключовете, токените и данните на заменената добавка ще бъдат изтрити</string>
     <string name="addons_open_external_link">Да се отвори ли външната връзка?</string>
+    <string name="youtube_setup_text">За YouTube е нужна безплатна добавка от автора на Fermata. Добавя се веднъж, след това тази плочка отваря направо YouTube.</string>
+    <string name="youtube_setup_add">Добавяне на YouTube</string>
     <string name="error_generic">Възникна грешка</string>
     <string name="error_message">Възникна грешка: %1$s</string>
     <string name="ai_new_chat">Нов чат</string>

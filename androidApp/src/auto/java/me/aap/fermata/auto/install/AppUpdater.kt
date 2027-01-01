@@ -6,8 +6,11 @@ import android.content.pm.PackageManager
 import android.os.Build
 import java.io.File
 import java.io.IOException
+import java.io.OutputStream
 import java.net.HttpURLConnection
 import java.net.URI
+import java.security.DigestInputStream
+import java.security.MessageDigest
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ensureActive
@@ -35,14 +38,18 @@ val EXTRA_APPS = listOf(
 	ExtraApp("com.sokkoban.attomedia.mirror.fs", "ATTO-2-Mirror-FS", "ATTO 2 Mirror FS", R.string.auto_install_mirror_fs_summary)
 )
 
-/** [name] is the name of the app, [created] is the ISO 8601 UTC upload time. */
+/**
+ * [name] is the name of the app, [created] is the ISO 8601 UTC upload time. [sha256] is of the APK of an app by
+ * another developer, checked instead of the signature.
+ */
 data class ReleaseInfo(
 	val packageName: String,
 	val name: String,
 	val version: String,
 	val downloadUrl: String,
 	val sizeBytes: Long,
-	val created: String
+	val created: String,
+	val sha256: String? = null
 )
 
 /** Offer pre-release builds too. A change makes the next check due. */
@@ -169,6 +176,12 @@ suspend fun checkForUpdates(context: Context, prefs: PrefStore, force: Boolean =
 		}
 	}
 
+private fun File.sha256(): String {
+	val md = MessageDigest.getInstance("SHA-256")
+	DigestInputStream(inputStream(), md).use { it.copyTo(OutputStream.nullOutputStream()) }
+	return md.digest().joinToString("") { "%02x".format(it) }
+}
+
 private fun updateDir(context: Context) = File(context.cacheDir, UPDATE_DIR)
 
 @Suppress("DEPRECATION")
@@ -178,9 +191,10 @@ private fun PackageManager.archiveInfo(apk: File, flags: Int): PackageInfo? = if
 	getPackageArchiveInfo(apk.path, flags)
 }
 
-/** An app that is not installed must have the signature of Fermata. */
+/** An app that is not installed must have the signature of Fermata or the [ReleaseInfo.sha256]. */
 @Suppress("DEPRECATION")
-private fun validate(context: Context, apk: File, pkg: String) {
+private fun validate(context: Context, apk: File, release: ReleaseInfo) {
+	val pkg = release.packageName
 	val pm = context.packageManager
 	// Some versions read the signers of an archive only for GET_SIGNATURES.
 	val flags = PackageManager.GET_SIGNING_CERTIFICATES or PackageManager.GET_SIGNATURES
@@ -193,6 +207,10 @@ private fun validate(context: Context, apk: File, pkg: String) {
 	}
 	if (installed != null && archive.longVersionCode < installed.longVersionCode) {
 		throw IOException("Older version: ${archive.versionName}")
+	}
+	if (release.sha256 != null) {
+		if (apk.sha256() != release.sha256) throw IOException("Checksum mismatch")
+		return
 	}
 	val si = archive.signingInfo
 	val certs = si?.apkContentsSigners.orEmpty().toSet() + si?.signingCertificateHistory.orEmpty() +
@@ -220,7 +238,7 @@ suspend fun downloadApk(
 		it.packageName == release.packageName && !isUpdate(release.version, it.versionName.orEmpty())
 	} == true
 	// Validated again: the app may have been uninstalled since, and the check of a new app is stricter.
-	if (cached && runCatching { validate(context, apk, release.packageName) }.isSuccess) {
+	if (cached && runCatching { validate(context, apk, release) }.isSuccess) {
 		return@withContext Result.success(apk)
 	}
 	try {
@@ -243,7 +261,7 @@ suspend fun downloadApk(
 			}
 		}
 		if (!part.renameTo(apk)) throw IOException("Failed to rename $part")
-		validate(context, apk, release.packageName)
+		validate(context, apk, release)
 		Result.success(apk)
 	} catch (e: Exception) {
 		dir.deleteRecursively()

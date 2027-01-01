@@ -3,7 +3,8 @@
     <string name="auto_install_title">Инсталиране за Android Auto и актуализации</string>
     <string name="auto_install_aa">Android Auto</string>
     <string name="auto_install_visible">ATTO 2 Media се показва в Android Auto</string>
-    <string name="auto_install_not_visible">ATTO 2 Media не се показва в Android Auto</string>
+    <string name="auto_install_not_visible">Не е инсталирано от Google Play</string>
+    <string name="auto_install_not_needed">Ако ползвате „Свързване с колата“ от началния екран, тук не правете нищо. Преинсталирането по-долу е само резервен начин и не е нужно за ТВ и музика.</string>
     <string name="auto_install_source">Инсталатор: %1$s, инициатор: %2$s</string>
     <string name="auto_install_unknown">неизвестен</string>
     <string name="auto_install_split">Приложението е инсталирано от разделен APK пакет и не може да се преинсталира. Инсталирайте версията в един самостоятелен APK файл.</string>
@@ -12,7 +13,7 @@
     <string name="auto_install_done_text">Android Auto вече може да показва ATTO 2 Media. Ако телефонът е свързан с автомобила, прекъснете връзката и го свържете отново.</string>
     <string name="auto_install_retry">Нов опит за стандартно преинсталиране</string>
     <string name="auto_install_classic">Преинсталиране за Android Auto</string>
-    <string name="auto_install_classic_summary">Препоръчителен метод. Когато Android ви подкани, докоснете „Актуализиране“, след което отворете ATTO 2 Media отново.</string>
+    <string name="auto_install_classic_summary">Когато Android ви подкани, докоснете „Актуализиране“, след което отворете ATTO 2 Media отново.</string>
     <string name="auto_install_adb">Преинсталиране чрез „Безжично отстраняване на грешки“</string>
     <string name="auto_install_adb_summary">Ръководство стъпка по стъпка. Използвайте го, ако стандартното преинсталиране не помогне.</string>
     <string name="auto_install_adb_failed">Устройството отхвърли инсталирането чрез „Безжично отстраняване на грешки“. Използвайте стандартното преинсталиране.</string>

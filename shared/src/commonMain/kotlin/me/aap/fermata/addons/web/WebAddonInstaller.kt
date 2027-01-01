@@ -218,6 +218,8 @@ class WebAddonInstaller(internal val manager: AddonManager) : AddonInstaller {
 		subclass(WebAddonEditRoute::class, WebAddonEditRoute.serializer())
 		subclass(WebAddonFolderRoute::class, WebAddonFolderRoute.serializer())
 		subclass(WebAddonRepoRoute::class, WebAddonRepoRoute.serializer())
+		// Here and not in YouTubeSetup, which is not always among the addons.
+		subclass(YouTubeSetupRoute::class, YouTubeSetupRoute.serializer())
 	}
 
 	override fun kind(a: Addon) = if (a is WebAddon) "Web addon" else null
@@ -267,6 +269,11 @@ class WebAddonInstaller(internal val manager: AddonManager) : AddonInstaller {
 		return (folder.value?.let { scan(it, FOLDER) }.orEmpty() + scan(customDir, CUSTOM) + scan(dir, INSTALLED))
 			.filter { it.id !in reserved }
 			.distinctBy(WebAddon::id)
+	}
+
+	/** Adds the [YouTubeSetup] tile if there is no YouTube addon. */
+	fun offerYouTube() {
+		if (manager.all.value.none { it.id == YouTubeSetup.ID }) manager.add(YouTubeSetup(this))
 	}
 
 	/** Downloads and validates the zip at [url], at most [MAX_SIZE]. */
@@ -359,6 +366,10 @@ class WebAddonInstaller(internal val manager: AddonManager) : AddonInstaller {
 			.awaitAll()
 			.filterNotNull()
 	}
+
+	/** The addon [id] of the default repository, null if it is not there or cannot be installed. */
+	internal suspend fun find(id: String): RepoEntry? =
+		GitHub.addons(DEFAULT_REPO, token(DEFAULT_REPO)).firstOrNull { it.id == id }?.let { entry(it) }
 
 	/** The update of [a], null if [a] is not from a listed repository, is gone from it or is up to date. */
 	suspend fun updateOf(a: WebAddon): RepoEntry? {
@@ -485,6 +496,7 @@ class WebAddonInstaller(internal val manager: AddonManager) : AddonInstaller {
 			reconcile { false }
 			// Kept for the addon of another source with this id, e.g. the installed one under a removed custom one.
 			if (manager.all.value.none { it.id == a.id }) wipe(m)
+			if (a.id == YouTubeSetup.ID) offerYouTube()
 		}
 		setPending(a.id, false)
 	}
@@ -508,7 +520,7 @@ class WebAddonInstaller(internal val manager: AddonManager) : AddonInstaller {
 	override suspend fun reload() = locked { reconcile { it.source == FOLDER } }
 
 	private fun reserved() = manager.all.value
-		.filterNot { it is WebAddon }
+		.filterNot { it is WebAddon || it is YouTubeSetup }
 		.map(Addon::id)
 		.toSet()
 

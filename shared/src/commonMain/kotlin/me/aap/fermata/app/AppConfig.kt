@@ -103,6 +103,7 @@ fun installApp(
 	val installer = WebAddonInstaller(manager)
 	manager.installer = installer
 	installer.load().forEach(manager::add)
+	installer.offerYouTube()
 	manager.start()
 	installer.autoUpdate()
 	// After start: the restored current launcher must be among the launchers, or it is reset.
