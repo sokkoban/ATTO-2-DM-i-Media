@@ -9,10 +9,10 @@
     <string name="car_setup_proxy_text">То е на английски. Отворете го и:\n• докоснете „Grant permissions“ и разрешете всичко;\n• под „Choose your car“ изберете колата;\n• докоснете „Enable auto-start“;\n• включете „Video in motion“, само за пътниците;\n• оставете „Developer mode“ включено.\nВърнете се тук и докоснете „Готово“.</string>
     <string name="car_setup_proxy_action">Отваряне на приложението</string>
     <string name="car_setup_wireless">Изключете вградената безжична връзка</string>
-    <string name="car_setup_wireless_text">В настройките на Android Auto:\n• слезте най-долу, докоснете 10 пъти „Версия“ и потвърдете;\n• отворете менюто ⋮ горе вдясно и изберете настройките за програмисти („Developer settings“);\n• изключете „Wireless Android Auto“.\nВърнете се тук и докоснете „Готово“. Ако решите да ползвате Android Auto без помощното приложение, включете го отново.</string>
+    <string name="car_setup_wireless_text">В настройките на Android Auto:\n• слезте най-долу, докоснете 10 пъти „Версия“ и потвърдете;\n• отворете менюто ⋮ горе вдясно и изберете „Настройки за програмисти“;\n• изключете „Wireless Android Auto“.\nВърнете се тук и докоснете „Готово“. Ако решите да ползвате Android Auto без помощното приложение, включете го отново.</string>
     <string name="car_setup_aa_action">Отваряне на Android Auto</string>
     <string name="car_setup_server">Пуснете връзката</string>
-    <string name="car_setup_server_text">В настройките на Android Auto отворете менюто ⋮ горе вдясно и изберете „Start head unit server“. Върнете се тук: стъпката се отмята сама. Може да потрябва отново преди пътуване, например след рестарт на телефона.</string>
+    <string name="car_setup_server_text">В настройките на Android Auto отворете менюто ⋮ горе вдясно и пуснете сървъра за инфо-развлечение („Start head unit server“). Ако там пише „Спиране на сървъра…“, той вече работи. Върнете се тук: стъпката се отмята сама. Може да потрябва отново преди пътуване, например след рестарт на телефона.</string>
     <string name="car_setup_confirm">Готово</string>
     <string name="car_setup_ready">Всичко е готово. Влезте в колата с включени Bluetooth и Wi-Fi. Ако колата попита дали да ползва този телефон за Android Auto, приемете.</string>
     <string name="car_setup_on_phone">Отворете този екран на телефона.</string>
